@@ -1,0 +1,26 @@
+{
+  "version": "0.5.0",
+  "name": "Spindle Map",
+  "identifier": "spindle_map",
+  "author": "PinkThor",
+  "github": "",
+  "homepage": "",
+  "description": "A zero-image, pure-vector dual-scale spatial map and containment tracker for roleplay.",
+  "permissions": [
+    "chats",
+    "chat_mutation",
+    "characters",
+    "world_books",
+    "interceptor",
+    "generation",
+    "decisions",
+    "embeddings",
+    "ui_panels"
+  ],
+  "requested_capabilities": [
+    "base64_decode"
+  ],
+  "entry_backend": "dist/backend.js",
+  "entry_frontend": "dist/frontend.js",
+  "minimum_lumiverse_version": "1.3.0"
+}
